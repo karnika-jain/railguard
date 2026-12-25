@@ -1,0 +1,133 @@
+{
+  "modelVersion": "IsolationForest-v2.0-Synthetic",
+  "trainedAt": "2026-12-11T16:38:03.841740+00:00",
+  "trainingSamples": 2520,
+  "features": [
+    "track_temperature",
+    "vibration",
+    "alignment_deviation",
+    "track_condition_index",
+    "obstruction_detected",
+    "signal_status_score",
+    "rainfall",
+    "humidity",
+    "wind_speed",
+    "infrastructure_stress"
+  ],
+  "featureStats": {
+    "track_temperature": {
+      "mean": 27.7588873640565,
+      "std": 5.49723576205798,
+      "median": 27.990890612295836,
+      "iqr": 7.289752949305672,
+      "min": 10.0,
+      "max": 42.0
+    },
+    "vibration": {
+      "mean": 2.1065591316750223,
+      "std": 0.6461976221314712,
+      "median": 2.1030855795757084,
+      "iqr": 0.8789706888759827,
+      "min": 0.3,
+      "max": 4.2
+    },
+    "alignment_deviation": {
+      "mean": 1.1250046219872032,
+      "std": 0.5337134942434972,
+      "median": 1.1008789732903113,
+      "iqr": 0.7458921928284572,
+      "min": 0.1,
+      "max": 2.8
+    },
+    "track_condition_index": {
+      "mean": 87.81628471285445,
+      "std": 4.490192874268035,
+      "median": 87.73237489020633,
+      "iqr": 6.0023586826970785,
+      "min": 72.11855521139319,
+      "max": 99.0
+    },
+    "obstruction_detected": {
+      "mean": 0.0,
+      "std": 0.001,
+      "median": 0.0,
+      "iqr": 0.001,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "signal_status_score": {
+      "mean": 95.90398375469577,
+      "std": 2.383061153847504,
+      "median": 95.96585651507937,
+      "iqr": 3.353068402623606,
+      "min": 88.20131269032997,
+      "max": 100.0
+    },
+    "rainfall": {
+      "mean": 2.222044762343657,
+      "std": 2.2177696710561334,
+      "median": 1.5277845853904606,
+      "iqr": 2.4055705781209027,
+      "min": 0.00045057093042711303,
+      "max": 14.0
+    },
+    "humidity": {
+      "mean": 56.158648411147794,
+      "std": 10.90667668412895,
+      "median": 55.95273456086155,
+      "iqr": 15.124235571854278,
+      "min": 25.0,
+      "max": 82.0
+    },
+    "wind_speed": {
+      "mean": 16.33187821603513,
+      "std": 5.936358871131425,
+      "median": 16.365335861122894,
+      "iqr": 8.166184670309391,
+      "min": 2.0,
+      "max": 34.94653710295097
+    },
+    "infrastructure_stress": {
+      "mean": 29.37519348035015,
+      "std": 4.336941847876394,
+      "median": 29.369522040269466,
+      "iqr": 5.859129292686141,
+      "min": 15.68428427289737,
+      "max": 42.0
+    }
+  },
+  "scoreBounds": {
+    "min": -0.1787986440367704,
+    "max": 0.13329751542253535
+  },
+  "evaluation": {
+    "testSamples": 680,
+    "normalTestSamples": 400,
+    "anomalousTestSamples": 280,
+    "accuracy": 0.9985,
+    "precision": 0.9964,
+    "recall": 1.0,
+    "f1Score": 0.9982,
+    "confusionMatrix": [
+      [
+        399,
+        1
+      ],
+      [
+        0,
+        280
+      ]
+    ],
+    "scenarioDetectionRatesPercent": {
+      "NORMAL": 99.75,
+      "EXCESSIVE_TRACK_TEMP": 100.0,
+      "ABNORMAL_VIBRATION": 100.0,
+      "TRACK_DETERIORATION": 100.0,
+      "TRACK_OBSTRUCTION": 100.0,
+      "SIGNAL_MALFUNCTION": 100.0,
+      "HEAVY_RAINFALL": 100.0,
+      "BRIDGE_STRESS": 100.0
+    },
+    "disclaimer": "Metrics are computed on synthetic test scenarios for academic demonstration only. Anomaly scores are uncalibrated Isolation Forest scores, not real-world probabilities."
+  }
+}

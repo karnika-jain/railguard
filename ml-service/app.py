@@ -6,6 +6,7 @@ model health checks, evaluation metrics, and synthetic retraining.
 
 from __future__ import annotations
 
+import os
 from typing import Any, Dict, List, Optional
 
 import joblib
@@ -31,9 +32,11 @@ app = FastAPI(
     version="2.0.0",
 )
 
+_cors_origins = [o.strip() for o in os.getenv("CORS_ORIGINS", "*").split(",") if o.strip()]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=_cors_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
